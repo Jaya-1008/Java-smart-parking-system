@@ -1,0 +1,9 @@
+# Eclipse
+bin/
+
+# Java compiled files
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store
